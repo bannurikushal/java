@@ -1,7 +1,11 @@
 package Opps;
 
 public class Dog {
-    String breed;
+    String name;
     int price;
-    String color;
+    String breed;
+    Dog(){
+        System.out.println("inside the default");
+    }
+    Dog(String breed,int price,String name){}
 }
